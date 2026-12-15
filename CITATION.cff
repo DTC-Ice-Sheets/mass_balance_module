@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "DTC-IS Mass Balance Module"
+abstract: >-
+  The mass_balance_module is a sub-component of the Digital Twin Component
+  for Ice Sheets (DTC-IS), an ESA-funded, EO-driven digital twin project. It
+  fetches earth observation data and derives current and future ice-sheet
+  mass balance predictions.
+authors:
+  - given-names: Sebastian Bjerregaard
+    family-names: Simonsen
+    affiliation: Technical University of Denmark
+    email: ssim@dtu.dk
+  - name: "DTC-IS consortium"
+    email: support@dtc-ice-sheets.org
+    website: "https://dtc-ice-sheets.org/"
+license: MIT
+repository-code: "https://github.com/DTC-Ice-Sheets/mass_balance_module"
+url: "https://dtc-ice-sheets.github.io/mass_balance_module/"
+keywords:
+  - ice sheets
+  - digital twin
+  - mass balance
+  - earth observation
