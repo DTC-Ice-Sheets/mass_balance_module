@@ -4,7 +4,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 name = "mass_balance_module"
-version = "1.0.3"
+version = "1.0.4"
 description = "DTC-IS module to fetch EO data and derive current and future mass balance predictions into the future."
 authors = [
     "Sebastian Bjerregaard Simonsen <ssim@dtu.dk>",
